@@ -1079,7 +1079,6 @@ function trustedPartnersContent(): array
 function trustedPartnerLogos(): array
 {
     $defaults = [
-        ['name' => 'Client Logo 1', 'src' => '/assets/images/logo-1.png'],
         ['name' => 'Client Logo 2', 'src' => '/assets/images/logos-2.png'],
         ['name' => 'Client Logo 3', 'src' => '/assets/images/logos-3.jpeg'],
         ['name' => 'Client Logo 4', 'src' => '/assets/images/logos-4.jpeg'],

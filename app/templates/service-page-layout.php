@@ -171,7 +171,6 @@ function renderServicePageLayout(array $config): void
     ];
 
     $brandLogos = [
-        ['name' => 'Informa Global', 'cat' => 'Trade Events', 'logo' => '/assets/images/logo-1.png'],
         ['name' => 'Bharat Tex Fair', 'cat' => 'Ministry of Textiles', 'logo' => '/assets/images/logos-10.jpeg'],
         ['name' => 'IHGF Delhi Autumn Fair 2027', 'cat' => 'Global Sourcing Fair', 'logo' => '/assets/images/logos-11.jpeg'],
         ['name' => 'Clarion Events', 'cat' => 'Exhibition Leader', 'logo' => '/assets/images/logos-2.png'],
@@ -181,7 +180,6 @@ function renderServicePageLayout(array $config): void
         ['name' => 'Northstar Travel Group', 'cat' => 'Travel Group', 'logo' => '/assets/images/logos-6.jpeg'],
         ['name' => 'Premier Logistics', 'cat' => 'Industrial Logistics', 'logo' => '/assets/images/logos-9.jpeg'],
         ['name' => 'Innovation Zero', 'cat' => 'CleanTech Congress', 'logo' => '/assets/images/logos-8.jpeg'],
-        ['name' => 'Stonex Jewellers', 'cat' => 'Luxury Retail', 'logo' => '/assets/images/stonex-jewellers-logo.png'],
         ['name' => 'BMJ Future Health', 'cat' => 'Healthcare Publishing', 'logo' => '/assets/images/logos-7.jpeg']
     ];
 

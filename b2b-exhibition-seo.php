@@ -61,7 +61,6 @@ $defaultFaqs = [
 $faqs = !empty($dbService['faqs']) ? $dbService['faqs'] : $defaultFaqs;
 
 $brandLogos = [
-    ['name' => 'Informa Global', 'logo' => '/assets/images/logo-1.png'],
     ['name' => 'Bharat Tex Fair', 'logo' => '/assets/images/logos-10.jpeg'],
     ['name' => 'IHGF Delhi Autumn Fair 2027', 'logo' => '/assets/images/logos-11.jpeg'],
     ['name' => 'Clarion Events', 'logo' => '/assets/images/logos-2.png'],
@@ -70,7 +69,6 @@ $brandLogos = [
     ['name' => 'The AI Summit', 'logo' => '/assets/images/logos-5.jpeg'],
     ['name' => 'Northstar Travel Group', 'logo' => '/assets/images/logos-6.jpeg'],
     ['name' => 'BMJ Future Health', 'logo' => '/assets/images/logos-7.jpeg'],
-    ['name' => 'Stonex Jewellers', 'logo' => '/assets/images/stonex-jewellers-logo.png'],
     ['name' => 'Innovation Zero', 'logo' => '/assets/images/logos-8.jpeg'],
     ['name' => 'Premier Logistics', 'logo' => '/assets/images/logos-9.jpeg'],
 ];
